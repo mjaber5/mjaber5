@@ -8,7 +8,6 @@ Building production-grade mobile applications with Flutter, focused on clean arc
 
 </div>
 
-<br/>
 
 ## About Me
 
